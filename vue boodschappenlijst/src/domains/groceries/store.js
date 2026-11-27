@@ -16,8 +16,8 @@ export const getGroceryById = id => computed(() => groceries.value.find(grocery 
 export const addGrocery = grocery => groceries.value.push(grocery);
 export const updateGrocery = (currentId, grocery) => groceries.value.splice(currentId, 1, grocery);
 
-export const idSetter = computed(() => {
+export const idSetter = () => {
     for (let i = 0; i < groceries.value.length; i++) {
         groceries.value[i].id = i;
     }
-});
+};

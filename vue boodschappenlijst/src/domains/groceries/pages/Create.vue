@@ -7,6 +7,8 @@
 import {ref} from 'vue';
 import GroceryForm from '../components/GroceryForm.vue';
 import {addGrocery} from '../store.js';
+import {idSetter} from '../store';
 
 const grocery = {product: '', price: 0, amount: 0, id: 'x'};
 </script>
+//idsetter werkend krijgen

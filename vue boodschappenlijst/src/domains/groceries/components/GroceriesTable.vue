@@ -10,7 +10,7 @@
                 </tr>
             </thead>
             <tbody>
-                <tr v-for="(item, index) in getAllGroceries">
+                <tr v-for="item in getAllGroceries" :key="item.id">
                     <td>
                         {{ item.product }}
                     </td>
