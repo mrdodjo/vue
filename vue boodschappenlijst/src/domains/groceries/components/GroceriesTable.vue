@@ -26,6 +26,9 @@
                     <td>
                         <routerLink :to="{name: 'groceries.edit', params: {id: item.id}}">edit</routerLink>
                     </td>
+                    <td>
+                        <button @click="(removeGrocery(item.id), idSetter)">delete {{ item.id }}</button>
+                    </td>
                 </tr>
                 <tr>
                     <td>totaal</td>
@@ -41,8 +44,8 @@
 </template>
 
 <script setup>
-import {ref, reactive, computed} from 'vue';
-import {getAllGroceries} from '../store';
+import {ref, computed} from 'vue';
+import {getAllGroceries, removeGrocery, idSetter} from '../store';
 
 const totalcalc = ref([]);
 

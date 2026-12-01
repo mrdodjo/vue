@@ -1,4 +1,4 @@
-import {ref, reactive, computed} from 'vue';
+import {ref, computed} from 'vue';
 
 //state
 const groceries = ref([
@@ -15,9 +15,9 @@ export const getGroceryById = id => computed(() => groceries.value.find(grocery 
 //actions
 export const addGrocery = grocery => groceries.value.push(grocery);
 export const updateGrocery = (currentId, grocery) => groceries.value.splice(currentId, 1, grocery);
-
-export const idSetter = () => {
+export const removeGrocery = currentId => groceries.value.splice(currentId, 1);
+export const idSetter = computed(() => {
     for (let i = 0; i < groceries.value.length; i++) {
         groceries.value[i].id = i;
     }
-};
+});
