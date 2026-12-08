@@ -55,4 +55,5 @@ const total = computed(() => {
     }
     return totalcalc.value.reduce((p, a) => p + a, 0);
 });
+//move getAllGroceries to overview & shorten total with a .reduce
 </script>
